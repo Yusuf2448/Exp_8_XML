@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/xsl" href="electronics.xsl"?>
+
+<catalog>
+
+    <product>
+        <name>iPhone 14</name>
+        <brand>Apple</brand>
+        <price>80000</price>
+        <category>Mobile</category>
+    </product>
+
+    <product>
+        <name>Galaxy S23</name>
+        <brand>Samsung</brand>
+        <price>75000</price>
+        <category>Mobile</category>
+    </product>
+
+    <product>
+        <name>MacBook Air M2</name>
+        <brand>Apple</brand>
+        <price>115000</price>
+        <category>Laptop</category>
+    </product>
+
+    <product>
+        <name>Dell XPS 13</name>
+        <brand>Dell</brand>
+        <price>95000</price>
+        <category>Laptop</category>
+    </product>
+
+    <product>
+        <name>HP Pavilion</name>
+        <brand>HP</brand>
+        <price>70000</price>
+        <category>Laptop</category>
+    </product>
+
+    <product>
+        <name>Sony Headphones</name>
+        <brand>Sony</brand>
+        <price>12000</price>
+        <category>Accessories</category>
+    </product>
+
+    <product>
+        <name>Boat Earbuds</name>
+        <brand>Boat</brand>
+        <price>3000</price>
+        <category>Accessories</category>
+    </product>
+
+    <product>
+        <name>iPad Air</name>
+        <brand>Apple</brand>
+        <price>60000</price>
+        <category>Tablet</category>
+    </product>
+
+    <product>
+        <name>Smart TV 55"</name>
+        <brand>LG</brand>
+        <price>65000</price>
+        <category>Television</category>
+    </product>
+
+    <product>
+        <name>Canon DSLR</name>
+        <brand>Canon</brand>
+        <price>55000</price>
+        <category>Camera</category>
+    </product>
+
+</catalog>
